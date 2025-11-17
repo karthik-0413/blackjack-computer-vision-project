@@ -1,0 +1,28 @@
+Things Karthik has added:
+1. Deck reshuffling logic: Added a discard pile that reshuffles back into the deck when 26 or fewer cards remain.
+2. Player balance tracking: Implemented a starting balance of $100, with automatic bet deduction and winnings addition per hand.
+3. Betting per hand: Ensured that every hand automatically deducts $10 and winnings are added correctly based on the outcome.
+4. Insurance option: Added an insurance bet when the dealer shows an Ace. Insurance pays 2:1 if dealer has Blackjack.
+5. Blackjack payout: Player receives 1.5× their bet for immediate Blackjack (natural 21 on first two cards).
+6. Hand splitting: Implemented basic split logic when player’s first two cards have the same value, with automatic bet adjustment.
+7. Double down: Player can double the bet on the first action and receive only one additional card.
+8. Hand description: Added “Soft” or “Hard” display for hands with Aces.
+9. Terminal UI card display: Prints player and dealer hands with card names and values for clarity.
+10. Dealer logic: Dealer hits until reaching 17 or higher, with automatic bust handling.
+11. Hand Calculation: Accurately computes the total value of each hand, accounting for Aces as either 1 or 11 to prevent unnecessary busts.
+12. Push Handling: Detects ties between the player’s hand and the dealer’s hand, returning the player’s bet without gain or loss.
+13. Game Over Detection via Amount Left: Automatically ends the game when the player’s balance falls below the minimum bet, preventing further hands from being played.
+
+
+Things Tom has added:
+1. Having Options to Select Rules - Tom
+
+
+Thinds to do:
+1. Add basic card counting and strategy - Tom
+
+
+Ideas for Camera Integration:
+    Feature Extraction
+    Compare Features
+    Kernel convolution with the image itself and find a match that way with comparison
